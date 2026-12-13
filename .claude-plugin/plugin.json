@@ -1,0 +1,13 @@
+{
+  "name": "engineering-skills-pack",
+  "version": "0.1.0",
+  "description": "Ten small, CI-checked engineering skills: recon, spec, plan, TDD, debug, review, simplify, ADR, security and ship.",
+  "author": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "homepage": "https://github.com/NHTanvir/engineering-skills-pack",
+  "repository": "https://github.com/NHTanvir/engineering-skills-pack",
+  "license": "MIT",
+  "keywords": ["skills", "engineering", "tdd", "code-review", "spec"]
+}

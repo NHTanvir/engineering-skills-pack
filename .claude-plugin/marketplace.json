@@ -1,0 +1,17 @@
+{
+  "name": "engineering-skills-pack",
+  "owner": {
+    "name": "NHTanvir"
+  },
+  "metadata": {
+    "description": "Lean engineering skills for coding agents, installed over HTTPS."
+  },
+  "plugins": [
+    {
+      "name": "engineering-skills-pack",
+      "source": "./",
+      "description": "Ten small, CI-checked engineering skills that any coding agent loads in under 12k tokens.",
+      "version": "0.1.0"
+    }
+  ]
+}
